@@ -1,0 +1,8 @@
+com\JunProjMirco\quiz_service\QuizServiceApplication.class
+com\JunProjMirco\quiz_service\Controller\QuizController.class
+com\JunProjMirco\quiz_service\model\QuizDto.class
+com\JunProjMirco\quiz_service\service\QuizService.class
+com\JunProjMirco\quiz_service\model\QuizDao.class
+com\JunProjMirco\quiz_service\feign\QuizInterface.class
+com\JunProjMirco\quiz_service\model\QuestionWrapper.class
+com\JunProjMirco\quiz_service\model\Response.class
